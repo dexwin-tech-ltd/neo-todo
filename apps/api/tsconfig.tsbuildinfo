@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/config.ts","./src/index.ts","./src/db/client.ts","./src/db/schema.ts","./src/lib/validate-response.ts","./src/modules/todo/todo.bootstrap.ts","./src/modules/todo/todo.repository.ts","./src/modules/todo/todo.route.ts","./src/modules/todo/todo.service.ts"],"errors":true,"version":"6.0.3"}
